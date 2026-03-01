@@ -35,6 +35,8 @@ input, button {
 #surprise-message {
     display: none;
     margin-top: 20px;
+    font-size: 22px;
+    opacity: 0;
 }
 
 .cake {
@@ -100,4 +102,5 @@ canvas {
     .slideshow img, .memes img {
         width:90%;
     }
+
 }
