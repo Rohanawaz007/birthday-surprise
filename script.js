@@ -134,4 +134,15 @@ function startEffects(){
     draw();
 }
 
+function showSurprise(){
+    const msg = document.getElementById("surprise-message");
+    msg.style.display = "block";
+    msg.style.opacity = "0";
+    msg.style.transition = "opacity 1s";
+
+    setTimeout(() => {
+        msg.style.opacity = "1";
+    }, 100);
+}
+
 window.onload=startCountdown;
