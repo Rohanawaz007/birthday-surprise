@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday to My Self ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PASSWORD + COUNTDOWN SCREEN -->
+<div id="password-screen">
+    <h2>Birthday Surprise Unlocks In ❤️</h2>
+    <h3 id="countdown"></h3>
+
+    <input type="password" id="passwordInput" disabled>
+    <button id="unlockBtn" onclick="checkPassword()" disabled>
+        Locked 🔒
+    </button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main-content">
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<h1 id="typewriter"></h1>
+
+<div class="cake">🎂</div>
+
+<div class="slideshow">
+    <img class="slides" src="photo1.jpg">
+    <img class="slides" src="photo2.jpg">
+</div>
+
+<h2>When you say you're not cute 😂</h2>
+
+<div class="memes">
+    <img src="meme1.jpg">
+    <img src="meme2.jpg">
+</div>
+
+<button onclick="showSurprise()">Click For Extra Love 💌</button>
+
+<div id="surprise-message">
+    Happy Birthday My Love ❤️  
+    You mean the world to me.
+</div>
+
+<!-- Romantic Popup -->
+<div id="lovePopup">
+    <div class="popup-content">
+        <h2>Happy Birthday to My Self 👑❤️</h2>
+        <p>
+            I’m so lucky to have you.  
+            Today is all about you 🎉
+        </p>
+        <button onclick="closePopup()">Continue ❤️</button>
+    </div>
+</div>
+
+<canvas id="effects"></canvas>
+<div class="hearts"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
